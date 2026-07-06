@@ -1,0 +1,23 @@
+{
+  "name": "webhooks",
+  "version": "0.1.0",
+  "description": "Inbound and outbound webhook endpoint framework.",
+  "installed_apps": [
+    "webhooks"
+  ],
+  "url_prefix": "api/webhooks/",
+  "requires_apps": [
+    "auth"
+  ],
+  "dependencies": [
+    "djangorestframework>=3.15"
+  ],
+  "migrations": true,
+  "tags": [
+    "webhooks",
+    "events",
+    "api"
+  ],
+  "author": "djuxhq",
+  "notes": "Endpoints: /api/webhooks/."
+}
